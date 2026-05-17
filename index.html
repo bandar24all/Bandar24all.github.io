@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandar Alanzi | Portfolio & CV</title>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Premium Color Theme: Royal Gold & Deep Navy Blue */
+        :root {
+            --navy-dark: #0f172a;
+            --navy-light: #1e293b;
+            --gold: #d4af37;
+            --gold-hover: #f3cd57;
+            --text-light: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--navy-dark);
+            color: var(--text-light);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: var(--navy-light);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        /* Header Section */
+        header {
+            text-align: center;
+            border-bottom: 2px solid var(--gold);
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            color: var(--gold);
+            font-size: 36px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin: 10px 0 0 0;
+            color: var(--text-muted);
+            font-size: 18px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Profile Sections */
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            color: var(--gold);
+            font-size: 22px;
+            border-left: 4px solid var(--gold);
+            padding-left: 15px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Items (Experience & Education) */
+        .item {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+        }
+
+        .item:last-child {
+            border-bottom: none;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .item-title {
+            font-weight: bold;
+            font-size: 18px;
+            color: var(--text-light);
+        }
+
+        .item-subtitle {
+            color: var(--gold);
+            font-style: italic;
+            font-size: 15px;
+            margin-top: 2px;
+        }
+
+        .item-date {
+            color: var(--text-muted);
+            font-size: 14px;
+            background: rgba(212, 175, 55, 0.1);
+            padding: 2px 10px;
+            border-radius: 20px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .item-desc {
+            margin-top: 8px;
+            color: var(--text-muted);
+            font-size: 15px;
+        }
+
+        /* Grid Lists (Skills & Certificates) */
+        .grid-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 12px;
+        }
+
+        .grid-list li {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 10px 15px;
+            border-radius: 6px;
+            border-left: 3px solid var(--gold);
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .grid-list li i {
+            color: var(--gold);
+        }
+
+        /* Footer Section */
+        footer {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+            text-align: center;
+        }
+
+        footer h3 {
+            color: var(--gold);
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s ease;
+            background: rgba(255, 255, 255, 0.03);
+            padding: 10px 20px;
+            border-radius: 30px;
+            border: 1px solid rgba(148, 163, 184, 0.1);
+        }
+
+        .contact-item:hover {
+            color: var(--gold);
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.05);
+            transform: translateY(-2px);
+        }
+
+        .contact-item i {
+            font-size: 18px;
+            color: var(--gold);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .container {
+                margin: 10px;
+                padding: 20px;
+            }
+            .item-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+            .item-date {
+                align-self: flex-start;
+                margin-top: 5px;
+            }
+            .contact-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+            }
+            .contact-item {
+                width: 85%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Bandar Alanzi</h1>
+        <p>information systems</p>
+    </header>
+
+    <!-- Professional Summary -->
+    <div class="section">
+        <div class="section-title"><i class="fa-solid fa-user"></i> About Me</div>
+        <p style="color: var(--text-muted);">Ambitious and detail-oriented Software Developer with a strong foundation in computer science, software design, and web development. Passionate about building efficient applications, solving complex algorithmic problems, and continuously adapting to modern tech stacks.</p>
+    </div>
+
+    <!-- Experience & Projects -->
+    <div class="section">
+        <div class="section-title"><i class="fa-solid fa-briefcase"></i> Experience & Projects</div>
+        
+        <div class="item">
+            <div class="item-header">
+                <div class="item-title">Academic & Personal Projects</div>
+                <span class="item-date">2024 - Present</span>
+            </div>
+            <div class="item-subtitle">Independent Developer</div>
+            <p class="item-desc">Developed multiple technical projects, focusing on desktop backend applications and responsive web development. Applied core software engineering principles to optimize performance and usability.</p>
+        </div>
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+        <div class="section-title"><i class="fa-solid fa-graduation-cap"></i> Education</div>
+        
+        <div class="item">
+            <div class="item-header">
+                <div class="item-title">Bachelor of Computer Science and Information Technology</div>
+                <span class="item-date">In Progress</span>
+            </div>
+            <div class="item-subtitle">Shaqra University</div>
+            <p class="item-desc">Focused academic coursework including Data Structures, Object-Oriented Programming, and Cybersecurity Fundamentals.</p>
+        </div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="section">
+        <div class="section-title"><i class="fa-solid fa-award"></i> Professional Certifications</div>
+        <ul class="grid-list">
+            <li><i class="fa-solid fa-circle-check"></i> Cisco HTML Certification</li>
+            <li><i class="fa-solid fa-circle-check"></i> Cisco Python Certification</li>
+        </ul>
+    </div>
+
+    <!-- Technical Skills -->
+    <div class="section">
+        <div class="section-title"><i class="fa-solid fa-code"></i> Technical Skills</div>
+        <ul class="grid-list">
+            <li><i class="fa-brands fa-python"></i> Python</li>
+            <li><i class="fa-brands fa-html5"></i> HTML5 & CSS3</li>
+            <li><i class="fa-brands fa-git-alt"></i> JavaScript</li>
+            <li><i class="fa-solid fa-laptop-code"></i> Data Structures</li>
+            <li><i class="fa-solid fa-shield-halved"></i> Cybersecurity Awareness</li>
+            <li><i class="fa-solid fa-brain"></i> Problem Solving</li>
+        </ul>
+    </div>
+
+    <!-- Contact Info (Footer) -->
+    <footer>
+        <h3>Get In Touch</h3>
+        <div class="contact-links">
+            <a href="mailto:bandar24all@gmail.com" class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <span>bandar24all@gmail.com</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/bandar-alanzi-b764a1403/" target="_blank" class="contact-item">
+                <i class="fa-brands fa-linkedin"></i>
+                <span>LinkedIn</span>
+            </a>
+
+            <a href="https://github.com/Bandar24all" target="_blank" class="contact-item">
+                <i class="fa-brands fa-github"></i>
+                <span>Bandar24all</span>
+            </a>
+        </div>
+    </footer>
+</div>
+
+</body>
+</html>
